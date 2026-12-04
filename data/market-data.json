@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:24:41.898216+00:00",
+  "updated_at": "2026-12-04T10:58:06.237004+00:00",
   "stocks": {
     "AAPL": {
       "symbol": "AAPL",
@@ -64,7 +64,7 @@
       ],
       "next_dividend_date": null,
       "source": "Yahoo Finance via yfinance",
-      "retrieved_at": "2026-12-03T21:24:41.069464+00:00"
+      "retrieved_at": "2026-12-04T10:58:05.016363+00:00"
     },
     "HYLD.TO": {
       "symbol": "HYLD.TO",
@@ -129,7 +129,7 @@
       ],
       "next_dividend_date": null,
       "source": "Yahoo Finance via yfinance",
-      "retrieved_at": "2026-12-03T21:24:41.360689+00:00"
+      "retrieved_at": "2026-12-04T10:58:05.453387+00:00"
     },
     "RY.TO": {
       "symbol": "RY.TO",
@@ -194,11 +194,11 @@
       ],
       "next_dividend_date": null,
       "source": "Yahoo Finance via yfinance",
-      "retrieved_at": "2026-12-03T21:24:41.806686+00:00"
+      "retrieved_at": "2026-12-04T10:58:06.104413+00:00"
     }
   },
   "usd_cad": {
-    "rate": 1.4264999628067017,
-    "date": "2026-12-03"
+    "rate": 1.4283699989318848,
+    "date": "2026-12-04"
   }
 }
