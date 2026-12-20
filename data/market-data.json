@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T01:04:18.016452+00:00",
+  "updated_at": "2026-12-20T00:36:11.366765+00:00",
   "stocks": {
     "AAPL": {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "currency": "USD",
-      "price": 328.7300109863281,
-      "price_date": "2026-12-17",
+      "price": 337.760009765625,
+      "price_date": "2026-12-18",
       "dividend_rate": 1.08,
       "last_dividend": {
         "date": "2026-11-12",
@@ -64,7 +64,7 @@
       ],
       "next_dividend_date": null,
       "source": "Yahoo Finance via yfinance",
-      "retrieved_at": "2026-12-19T01:04:16.424387+00:00"
+      "retrieved_at": "2026-12-20T00:36:09.651049+00:00"
     },
     "HYLD.TO": {
       "symbol": "HYLD.TO",
@@ -129,7 +129,7 @@
       ],
       "next_dividend_date": null,
       "source": "Yahoo Finance via yfinance",
-      "retrieved_at": "2026-12-19T01:04:17.031303+00:00"
+      "retrieved_at": "2026-12-20T00:36:10.298192+00:00"
     },
     "RY.TO": {
       "symbol": "RY.TO",
@@ -194,11 +194,11 @@
       ],
       "next_dividend_date": null,
       "source": "Yahoo Finance via yfinance",
-      "retrieved_at": "2026-12-19T01:04:17.811787+00:00"
+      "retrieved_at": "2026-12-20T00:36:11.180662+00:00"
     }
   },
   "usd_cad": {
-    "rate": 1.442199945449829,
-    "date": "2026-12-19"
+    "rate": 1.4422999620437622,
+    "date": "2026-12-20"
   }
 }
