@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:09:12.467152+00:00",
+  "updated_at": "2026-12-23T01:59:56.674074+00:00",
   "stocks": {
     "AAPL": {
       "symbol": "AAPL",
@@ -64,14 +64,14 @@
       ],
       "next_dividend_date": null,
       "source": "Yahoo Finance via yfinance",
-      "retrieved_at": "2026-12-22T03:09:11.633830+00:00"
+      "retrieved_at": "2026-12-23T01:59:55.601928+00:00"
     },
     "HYLD.TO": {
       "symbol": "HYLD.TO",
       "name": "HAMILTON ENHANCED US COVERED CA",
       "currency": "CAD",
-      "price": 14.600000381469727,
-      "price_date": "2026-12-21",
+      "price": 14.529999732971191,
+      "price_date": "2026-12-22",
       "dividend_rate": null,
       "last_dividend": {
         "date": "2026-11-30",
@@ -129,14 +129,14 @@
       ],
       "next_dividend_date": null,
       "source": "Yahoo Finance via yfinance",
-      "retrieved_at": "2026-12-22T03:09:11.939827+00:00"
+      "retrieved_at": "2026-12-23T01:59:55.984789+00:00"
     },
     "RY.TO": {
       "symbol": "RY.TO",
       "name": "ROYAL BANK OF CANADA",
       "currency": "CAD",
-      "price": 259.0199890136719,
-      "price_date": "2026-12-21",
+      "price": 259.70001220703125,
+      "price_date": "2026-12-22",
       "dividend_rate": 7.56,
       "last_dividend": {
         "date": "2026-10-26",
@@ -194,11 +194,11 @@
       ],
       "next_dividend_date": null,
       "source": "Yahoo Finance via yfinance",
-      "retrieved_at": "2026-12-22T03:09:12.370268+00:00"
+      "retrieved_at": "2026-12-23T01:59:56.542029+00:00"
     }
   },
   "usd_cad": {
-    "rate": 1.4376599788665771,
-    "date": "2026-12-22"
+    "rate": 1.434399962425232,
+    "date": "2026-12-23"
   }
 }
